@@ -1,0 +1,66 @@
+# =========================
+# 🔒 ข้อมูลความลับและ Environment Variables (สำคัญที่สุด)
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+# หากไฟล์ mcp_config.json ของคุณมีการใส่รหัสผ่านฐานข้อมูลตรงๆ ควรปลดคอมเมนต์บรรทัดล่างนี้
+# .agents/mcp_config.json 
+
+# =========================
+# 🖥️ ฝั่ง Frontend (Next.js / Node.js)
+# =========================
+node_modules/
+.pnp
+.pnp.js
+.next/
+out/
+build/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel/
+.eslintcache
+
+# =========================
+# ⚙️ ฝั่ง Backend (Python / FastAPI)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+# 🕷️ เครื่องมือ Web Scraping (Playwright)
+# =========================
+playwright-report/
+test-results/
+.playwright-cache/
+blob-report/
+
+# =========================
+# 📁 ระบบปฏิบัติการและ IDE
+# =========================
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================
+# 📝 ไฟล์ Logs อื่นๆ
+# =========================
+*.log
